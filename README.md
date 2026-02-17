@@ -1,84 +1,38 @@
-<!DOCTYPE html>
-<html>
-<head>
-</head>
-<body>
-	
-<p align="left">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Consolas&duration=2000&pause=1000&color=F71D1D&background=39FFDF00&multiline=true&random=false&width=435&height=100&lines=Hi+my+name+is+Aalhad+Rangnekar;I+am+an+aspiring+full-stack+developer;Currently+working+with+Outsystems" alt="Typing SVG" /></a>
-</p>
+# Aalhad Rangnekar
 
- <div class="container">
-        <h1>About Me</h1>
-        <p>
-            I used to be a Chef, an EMT, and studied supply chain in university before I fell in love with programming.
-        </p>
-        <p>
-            I enjoy gaming and recently, as of a year ago, got really passionate about weightlifting.
-        </p>
-        <h3>My PC Specifications</h3>
-        <ul>
-            <li>
-                <span class="spec-category">Processor:</span>
-                Ryzen 5 5600X
-            </li>
-            <li>
-                <span class="spec-category">Motherboard:</span>
-                B550M ASROCK AC
-            </li>
-            <li>
-                <span class="spec-category">RAM:</span>
-                2X16GB KLEVV CRAS XR 3600MHZ
-            </li>
-            <li>
-                <span class="spec-category">Graphics Card:</span>
-                NVIDIA RTX 4090 TRINITY OC 24GB
-            </li>
-            <li>
-                <span class="spec-category">Storage:</span>
-                1TB LEGEND 710 NVME GEN3
-            </li>
-            <li>
-                <span class="spec-category">Power Supply:</span>
-                EVGA GT1000 GOLD 80+
-            </li>
-            <li>
-                <span class="spec-category">Cooling:</span>
-                DASHFLOW 240
-            </li>
-        </ul>
-    </div>
-<div class ="container">
-<h1>Languages and Tools</h1>
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo"  />
-  <img width="12"/>
-  <img src="https://www.svgrepo.com/show/331760/sql-database-generic.svg" height="30" alt="csharp logo"  />
-  <img width="12"/>
-</div>
-</div>
+Software Developer building performant, high-quality digital experiences.
 
-<div>
-	<img src="OutsystemsCerts.png" alt="outsystems certs" />
-</div>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Site-111111?style=for-the-badge)](https://portfolio-rho-gules-49.vercel.app/#about)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aalhadr/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rangnekaraalhad@gmail.com)
 
+## About Me
 
+I am a software developer with 3 years of experience, focused on OutSystems and modern web technologies.  
+My core stack includes OutSystems, JavaScript, and TypeScript, with an emphasis on shipping performant and polished user experiences.
 
-<h1>Contact Me</h1>
-<div align="left">
-  <a href="mailto:rangnekaraalhad@gmail.com"><img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  /></a>
-	<img width="12"/>
-  <a href="https://www.linkedin.com/in/aalhadr/"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  /></a>
-	<img width="12"/>
-</div>
-</body>
+## Technical Skills
 
+### Languages
+- JavaScript
+- TypeScript
+- SQL
+- HTML
+- CSS
 
+### Frameworks and Platforms
+- React
+- OutSystems
+
+### Tools
+- Git and GitHub
+
+## Certifications
+
+![OutSystems Certifications](OutsystemsCerts.png)
+
+## Let’s Connect
+
+- Portfolio: [portfolio-rho-gules-49.vercel.app](https://portfolio-rho-gules-49.vercel.app/#about)
+- Email: [rangnekaraalhad@gmail.com](mailto:rangnekaraalhad@gmail.com)
+- LinkedIn: [linkedin.com/in/aalhadr](https://www.linkedin.com/in/aalhadr/)
