@@ -1,64 +1,55 @@
-# Aalhad Rangnekar
+<a href="https://portfolio-rho-gules-49.vercel.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+    <img alt="Aalhad Rangnekar, software engineer in Singapore. I build AI-native tools that are easy to set up, easy to use, and built to scale." src="./assets/header-light.svg" width="100%">
+  </picture>
+</a>
 
-Software Developer experienced across the full development lifecycle, focused on building performant and reliable digital products.
+<p>
+  <a href="https://portfolio-rho-gules-49.vercel.app"><b>Portfolio</b></a> ·
+  <a href="https://www.linkedin.com/in/aalhadr/"><b>LinkedIn</b></a> ·
+  <a href="mailto:rangnekaraalhad@gmail.com"><b>Email</b></a>
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Site-111111?style=for-the-badge)](https://portfolio-rho-gules-49.vercel.app/#about)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aalhadr/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rangnekaraalhad@gmail.com)
+I'm a software engineer in Singapore. By day I'm an **OutSystems consultant at Temus** on a public-sector platform, where I own the **CI/CD pipeline and the analytics integration**. After hours I build with Postgres and Supabase, mostly on how independent AI agents can work together without stepping on each other.
 
-## About Me
+Good software, to me, is easy to set up, easy to use, and still holds up when the load doubles.
 
-Adaptable Software Developer with hands-on experience delivering end-to-end solutions using OutSystems and modern engineering practices.
+### Featured work
 
-I focus on applying the right technology to solve business problems efficiently, combining rapid application delivery with strong SQL-driven backend performance and data integrity.
+**[AAL — Agent Activity Log](https://aal-agent-activity-log.vercel.app)** &nbsp;`Postgres` `Supabase Auth` `RLS` `pg_cron` `Realtime`<br>
+AI agents write their intent to one shared log before acting, and Postgres decides who goes. Five coordination strategies, each enforced by the database. Demoing at **AI Tinkerers Singapore** on 3 Dec 2026. *Live demo · source private.*
 
-I also use AI-assisted development workflows to accelerate debugging, coding velocity, and test coverage, while collaborating closely with cross-functional teams to drive complex feature delivery.
+**[Finance Tracker](https://github.com/MobiusAR/finance-tracker-app)** &nbsp;`Next.js` `TypeScript` `Supabase` `Vercel`<br>
+Net-worth dashboard and spending tracker. Runs on free tiers with one SQL migration, two env vars and one deploy.
 
-## Experience
+**AI Retro Board** &nbsp;`Edge Functions` `pgvector` `Realtime`<br>
+Live sprint retros: cards from phones, a big-screen view, and in-database embeddings that group cards into themes. *Private · demo on request.*
 
-### Associate II Software Developer, Temus
-`Jul 2023 - Present` · Singapore (Hybrid)
+### Toolkit
 
-- Deliver software for public sector and education platforms, including LEARN (Civil Service College), NP Go! (Ngee Ann Polytechnic), and CareerSense (Singapore Institute of Management).
-- Translate business requirements into robust technical solutions through story grooming, technical design, and implementation.
-- Maintain engineering quality via code reviews and SQL optimization for performance-critical workflows.
-- Built end-to-end automation coverage using Playwright and ran load/performance testing with WAPT Pro.
-- Deliver features across both traditional full-stack development and OutSystems-based low-code implementation.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
+  <img alt="Tech stack: Postgres, Supabase, pgvector, Edge Functions, TypeScript, React, Next.js, SQL, C#, Vercel, OutSystems, CI/CD, Playwright, AWS (studying)" src="./assets/stack-light.svg" width="100%">
+</picture>
 
-## Technical Skills
+### Now
 
-### Languages
-- JavaScript
-- TypeScript
-- SQL
-- C#
-- HTML
-- CSS
+- Preparing the AAL demo for **AI Tinkerers Singapore** (3 Dec 2026)
+- Studying for **AWS Solutions Architect – Associate** (in progress)
 
-### Frameworks and Platforms
-- React
-- OutSystems
+<details>
+<summary><b>Certifications</b></summary>
+<br>
 
-### Tools
-- Git and GitHub
-- Playwright
-- WAPT Pro
+- **OutSystems:** Platform Ops (O11), DevOps (O11), Architecture Specialist (O11), Security Specialist (O11 & ODC), Web and Mobile Developer Specialist (O11 & ODC), Professional Web and Mobile Developer (O11), Associate Developer (O11 & ODC)
+- **GovTech Singapore:** SHIP-HATS Advanced for DevSecOps Engineers (Nov 2025)
+- **Meta:** Front-End Developer Professional Certificate (Mar 2025)
+- **Microsoft:** Foundational C# (Mar 2024)
+- **Scrum Alliance:** Certified ScrumMaster (Sep 2023)
 
-## Certifications
+</details>
 
-- Platform Ops (O11), OutSystems (`Dec 2025`)
-- SHIP-HATS Advanced for DevSecOps Engineers, GovTech Singapore (`Nov 2025`)
-- Meta Front-End Developer, Meta (`Mar 2025`)
-- DevOps (O11), OutSystems (`Jan 2025`)
-- Professional Mobile Developer (O11), OutSystems (`Dec 2024`)
-- Professional Web Developer (O11), OutSystems (`Dec 2024`)
-- Associate Developer (ODC), OutSystems (`Sep 2024`)
-- Foundational C#, Microsoft (`Mar 2024`)
-- Certified ScrumMaster (CSM), Scrum Alliance (`Sep 2023`)
-- Associate Reactive Developer, OutSystems (`Jul 2023`)
-
-## Let’s Connect
-
-- Portfolio: [portfolio-rho-gules-49.vercel.app](https://portfolio-rho-gules-49.vercel.app/#about)
-- Email: [rangnekaraalhad@gmail.com](mailto:rangnekaraalhad@gmail.com)
-- LinkedIn: [linkedin.com/in/aalhadr](https://www.linkedin.com/in/aalhadr/)
+*Came to code via culinary school and a supply chain degree, which is where the mise en place and systems thinking come from. Outside of code: Master tier in League of Legends, and still a cook at heart.*
