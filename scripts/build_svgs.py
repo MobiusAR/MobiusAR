@@ -287,7 +287,7 @@ def aal_card(c):
     b.append(f'<rect x="32" y="{H-62}" width="132" height="36" rx="18" fill="{c["ink"]}"/>')
     b.append(T('inter-600', 'Live demo', 13, 50, H - 39.5, c['bg']))
     b.append(arrow(140, H - 38, '#FB8C4E' if c is THEMES['light'] else c['ember'], 8))
-    b.append(T('inter-400', 'AI Tinkerers Singapore · 3 Dec 2026', 12, 178, H - 39.5, c['muted']))
+    b.append(T('inter-400', 'Best viewed on desktop', 12, 178, H - 39.5, c['muted']))
     # right: strategies table
     X, Y = 480, 30
     b.append(f'<rect x="{X}" y="{Y}" width="370" height="{H-60}" rx="12" fill="{c["bg"]}" stroke="{c["line"]}"/>')

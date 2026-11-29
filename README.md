@@ -35,11 +35,6 @@ I'm a software engineer in Singapore. By day I'm an **OutSystems consultant at T
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg"><img alt="Postgres, Supabase, pgvector, Edge Functions, RLS, TypeScript, React, Next.js, SQL, C#, Vercel, OutSystems, CI/CD, Playwright, AWS SAA in progress" src="./assets/stack-light.svg" width="100%"></picture>
 
-### Now
-
-- Demoing **AAL** at **AI Tinkerers Singapore** on 3 Dec 2026
-- Studying for **AWS Solutions Architect – Associate** (in progress)
-
 <details>
 <summary><b>Certifications</b></summary>
 <br>
